@@ -11,10 +11,10 @@ var respecConfig =
   title: "Informatiemodel Externe Veiligheid",
   //subtitle: "Versie 4.0.0",
   //-- specStatus is verplicht! (activeer 1 van de volgende)
-  //specStatus: "wv",               // Werkversie
+  specStatus: "wv",               // Werkversie
   //specStatus: "cv",                 // Consultatieversie
   //specStatus: "vv",               // Versie ter vaststelling
-  specStatus: "def",              // Vastgestelde versie
+  //specStatus: "def",              // Vastgestelde versie
   //specStatus: "basis",            // Basis Document
 
   //-- specType is verplicht bij alle andere dan basis
@@ -31,9 +31,9 @@ var respecConfig =
   publishDate: "2026-11-30",  	        	  // Format is "YYYY-MM-DD"  
   publishVersion: "versie 4.0.0",
   // previous version parts
-  previousPublishDate: "2026-11-11",    	  // Format is "YYYY-MM-DD"
+  previousPublishDate: "2026-11-30",    	  // Format is "YYYY-MM-DD"
   previousPublishVersion: "4.0.0",
-  previousMaturity: "vv",
+  previousMaturity: "def",
 
   // Format is "YYYY-MM-DD"
   //-- de namen van de Editor(s) ------------------------------------------------------
